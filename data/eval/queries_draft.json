@@ -36,8 +36,8 @@
    ],
    "answerable": true,
    "notes": "",
-   "verified": false,
-   "verified_by": ""
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
   },
   {
    "id": "E03",
@@ -107,8 +107,8 @@
    ],
    "answerable": true,
    "notes": " | 2026-12-13: equivalent pages added by identical-sentence match: D11:4",
-   "verified": false,
-   "verified_by": ""
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
   },
   {
    "id": "E07",
@@ -168,8 +168,8 @@
    ],
    "answerable": true,
    "notes": "",
-   "verified": false,
-   "verified_by": ""
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
   },
   {
    "id": "E11",
@@ -271,8 +271,8 @@
    ],
    "answerable": true,
    "notes": "",
-   "verified": false,
-   "verified_by": ""
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
   },
   {
    "id": "S03",
@@ -342,8 +342,8 @@
    ],
    "answerable": true,
    "notes": "",
-   "verified": false,
-   "verified_by": ""
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
   },
   {
    "id": "T01",
@@ -444,8 +444,8 @@
    ],
    "answerable": true,
    "notes": "",
-   "verified": false,
-   "verified_by": ""
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
   },
   {
    "id": "T08",
@@ -560,8 +560,8 @@
    ],
    "answerable": true,
    "notes": "",
-   "verified": false,
-   "verified_by": ""
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
   },
   {
    "id": "M01",
@@ -574,8 +574,8 @@
    ],
    "answerable": true,
    "notes": "Needs two sentences (possibly two chunks).",
-   "verified": false,
-   "verified_by": ""
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
   },
   {
    "id": "M02",
@@ -589,8 +589,8 @@
    ],
    "answerable": true,
    "notes": "",
-   "verified": false,
-   "verified_by": ""
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
   },
   {
    "id": "M03",
@@ -665,8 +665,8 @@
    ],
    "answerable": true,
    "notes": "Arithmetic: 415*1.17 = 485.6. | 2026-12-13: equivalent pages added by identical-sentence match: D18:14",
-   "verified": false,
-   "verified_by": ""
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
   },
   {
    "id": "M08",

@@ -128,7 +128,7 @@ Read these as: the pipeline does **not** recover more numbers than plain BM25 on
 - Index: exact flat search is kept; HNSW and IVF only pay off at larger sizes (synthetic 33,510 vectors, latency and recall only).
 - Embedding model: larger is not better; after reranking MiniLM, bge-small and mpnet-base are identical.
 - Retry with a wider pool before abstaining: rescued no query (negative result).
-- Gold answers: 24 of 55 answerable ones carry a recorded check (20 by the student against source sentences, 4 by search); one friend answered 14 more.
+- Gold answers: 34 of 55 answerable ones carry a recorded check (30 by the student against source sentences, 4 by search); one friend answered 14 more.
 
 ## Limitations that matter
 - Context length was not varied: the system has no text generator.

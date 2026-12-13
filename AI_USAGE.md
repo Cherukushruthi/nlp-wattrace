@@ -13,7 +13,7 @@
 - Hand-labelled 61 real sentence pairs for NLI evaluation and reviewed 45 labels; four labels were changed in a later review, with the original labels retained.
 - Read the source passage explaining the differences between the 58, 60 and 70 TWh figures and developed the corresponding rule from that evidence.
 - Checked four reference answers against source sentences and arranged for a friend to check 14 questions against the passages.
-- Read 20 further reference answers against the source sentences printed by a script (the assistant gave its own reading first and I confirmed it); two needed wording fixes. In total 24 of 55 answerable answers carry a recorded check.
+- Read 30 further reference answers against the source sentences printed by a script (the assistant gave its own reading first and I confirmed it); two needed wording fixes. In total 34 of 55 answerable answers carry a recorded check.
 - Ran retrieval, conflict-detection, verification and end-to-end evaluations. I preserved the results from before and after a test-discovered bug fix.
 - Tested the Streamlit application and checked the technical report against the saved results.
 

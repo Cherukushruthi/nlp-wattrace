@@ -41,6 +41,8 @@ python src/classify.py             # document-type classifier (weak baseline)
 python src/claims.py               # numeric claims table
 python src/chunking.py 200 40      # chunk config w200_o40 (also 100 20 and 400 80 for the experiment)
 ```
+A fresh clone rebuilt with exactly these steps (plus the manual D18 download) reproduces the dev retrieval table below to the last digit (checked 2026-12-13; 1,117 chunks after `dedup.py` marks D01 and D14 as duplicates of D18 and D15).
+
 Indexes are built automatically on first use (`Retriever.sync()`). Model files and raw data are git-ignored.
 
 ## Fine-tuned NLI model (not included)

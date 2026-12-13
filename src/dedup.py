@@ -80,6 +80,15 @@ def main():
     con.execute("DROP TABLE IF EXISTS relations")
     con.execute("CREATE TABLE relations (doc_a TEXT, doc_b TEXT, jaccard REAL, containment REAL, relation TEXT)")
     con.executemany("INSERT INTO relations VALUES (?,?,?,?,?)", rows)
+
+    # keep one document of each duplicate pair: the one with more pages, else the later id
+    n_units = dict(con.execute("SELECT doc_id, n_units FROM docs"))
+    con.execute("UPDATE docs SET near_dup_of = NULL WHERE doc_id NOT LIKE 'U%'")
+    for a, b, J, C, rel in rows:
+        if rel in ("exact_duplicate", "near_duplicate"):
+            keep, drop = sorted((a, b), key=lambda d: (n_units[d], d), reverse=True)[:2]
+            con.execute("UPDATE docs SET near_dup_of = ? WHERE doc_id = ?", (keep, drop))
+    print("near_dup_of set:", con.execute("SELECT doc_id, near_dup_of FROM docs WHERE near_dup_of IS NOT NULL").fetchall())
     con.commit()
 
     print("\nsynthetic test (variants made from real documents; true overlap known):")

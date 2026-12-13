@@ -52,6 +52,19 @@ OMP_NUM_THREADS=1 KMP_DUPLICATE_LIB_OK=TRUE TOKENIZERS_PARALLELISM=false python 
 ```
 The training data (synthetic claim pairs) is generated from the processed corpus, so the data steps above must have run first. The retrieval, abstention and app parts do not need this model.
 
+## Configuration (fixed choices)
+| Part | Setting |
+|---|---|
+| Chunking | sentence-aware, 200 words, 40 overlap (`w200_o40`, 1,117 chunks) |
+| BM25 | from scratch, k1 = 1.5, b = 0.75 |
+| Dense model | `sentence-transformers/all-MiniLM-L6-v2` + FAISS flat inner-product index |
+| Fusion | reciprocal rank fusion, k = 60; adaptive weights 2:1 (lexical) or 1:2 (semantic), year boost 1.5 |
+| Reranker | `cross-encoder/ms-marco-MiniLM-L-6-v2`, pool of 30 hybrid candidates |
+| Retrieval depth | 8 chunks per question, 3 per sub-query; retry pass: pool 60, 16 and 6 chunks |
+| Abstention | best reranker score below 4.5, or no usable fact |
+| NLI | `cross-encoder/nli-deberta-v3-xsmall` fine-tuned 3 epochs, batch 16, learning rate 3e-5 |
+| Dedup | 5-word shingles, 128 MinHash permutations, near duplicate at Jaccard 0.7, excerpt at containment 0.75 |
+
 ## Evaluation data
 `data/eval/queries_draft.json`: 63 queries (exact, semantic, temporal, relationship, multihop, conflict, unanswerable), with gold answers and gold evidence pages. Split: dev 22, test 41. Unanswerable queries were checked for absence in the corpus. `data/eval/friend_results.json` records an independent reading check (one annotator).
 

@@ -50,6 +50,8 @@ The fine-tuned model (`models/nli_ft`, a few hundred MB) is git-ignored. Recreat
 ```
 OMP_NUM_THREADS=1 KMP_DUPLICATE_LIB_OK=TRUE TOKENIZERS_PARALLELISM=false python src/train_nli.py   # about 9 minutes on CPU
 ```
+Or download the trained model (zip, about 250 MB): https://drive.google.com/file/d/1JlnblOhO-qlz6xZKeXKLZGo6-mKHSVC9/view?usp=sharing and unzip it into `models/` so that the folder `models/nli_ft` exists (`unzip nli_ft.zip -d models/`).
+
 The training data (synthetic claim pairs) is generated from the processed corpus, so the data steps above must have run first. The retrieval, abstention and app parts do not need this model.
 
 ## Configuration (fixed choices)

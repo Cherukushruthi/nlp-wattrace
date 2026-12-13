@@ -148,6 +148,7 @@ See `AI_USAGE.md` (summary) and `AI_USAGE_detailed_log.md` (step-by-step log of 
 ```
 data/urls.csv, download_data.py   source list and downloader
 src/                              all code (pipeline, evaluation, experiments, app)
+                                  (there are no Jupyter notebooks: every step is a runnable script)
 data/eval, data/nli               evaluation queries, NLI training and labelled pairs
 results/                          JSON results of every reported experiment
 report/                           technical report (PDF) and failure_notes.md

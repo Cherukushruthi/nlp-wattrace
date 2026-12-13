@@ -1,0 +1,66 @@
+{
+ "split": "dev",
+ "n": 20,
+ "weighting": {
+  "lexical": 18,
+  "semantic": 2
+ },
+ "metrics": {
+  "hybrid": {
+   "s1": 0.5,
+   "s5": 0.95,
+   "mrr": 0.65,
+   "ms": 31.2,
+   "s5_by_type": {
+    "conflict": "3/3",
+    "exact": "6/6",
+    "multihop": "3/3",
+    "relationship": "1/2",
+    "semantic": "3/3",
+    "temporal": "3/3"
+   }
+  },
+  "adaptive": {
+   "s1": 0.6,
+   "s5": 0.9,
+   "mrr": 0.71,
+   "ms": 10.5,
+   "s5_by_type": {
+    "conflict": "3/3",
+    "exact": "6/6",
+    "multihop": "3/3",
+    "relationship": "1/2",
+    "semantic": "3/3",
+    "temporal": "2/3"
+   }
+  },
+  "rerank": {
+   "s1": 0.55,
+   "s5": 1.0,
+   "mrr": 0.71,
+   "ms": 863.6,
+   "s5_by_type": {
+    "conflict": "3/3",
+    "exact": "6/6",
+    "multihop": "3/3",
+    "relationship": "2/2",
+    "semantic": "3/3",
+    "temporal": "3/3"
+   }
+  },
+  "rerank_adaptive": {
+   "s1": 0.55,
+   "s5": 1.0,
+   "mrr": 0.71,
+   "ms": 682.1,
+   "s5_by_type": {
+    "conflict": "3/3",
+    "exact": "6/6",
+    "multihop": "3/3",
+    "relationship": "2/2",
+    "semantic": "3/3",
+    "temporal": "3/3"
+   }
+  }
+ }
+}

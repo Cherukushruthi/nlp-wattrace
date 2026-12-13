@@ -1,0 +1,17 @@
+{
+ "heuristic_val": {
+  "accuracy": 0.93,
+  "macro_f1": 0.931,
+  "n": 57
+ },
+ "zero_shot_val": {
+  "accuracy": 0.719,
+  "macro_f1": 0.718,
+  "n": 57
+ },
+ "finetuned_val": {
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "n": 57
+ }
+}

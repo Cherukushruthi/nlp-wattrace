@@ -1,0 +1,8 @@
+{
+ "n": 33,
+ "gate_recall": 1.0,
+ "zero-shot_recall": 0.394,
+ "zero-shot_plus_gate_recall": 0.394,
+ "fine-tuned_recall": 0.848,
+ "fine-tuned_plus_gate_recall": 0.848
+}

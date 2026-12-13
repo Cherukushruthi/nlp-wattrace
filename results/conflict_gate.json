@@ -1,0 +1,17 @@
+{
+ "gate_alone": {
+  "relations": {
+   "explained": 16,
+   "conflict": 9,
+   "unrelated": 13,
+   "agree": 23
+  },
+  "false_conflict_rate": 0.148,
+  "accuracy": 0.656,
+  "macro_f1": 0.46,
+  "n": 61
+ },
+ "synthetic_value_recall": 0.0,
+ "nli_alone_false_conflict": 0.18,
+ "nli_plus_gate_false_conflict": 0.049
+}

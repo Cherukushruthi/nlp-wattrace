@@ -1,0 +1,127 @@
+{
+ "summary": {
+  "n": 7,
+  "page_recall_single": 0.971,
+  "page_recall_decomposed": 0.857,
+  "doc_recall_single": 0.964,
+  "doc_recall_decomposed": 0.857,
+  "any_gold_single": 1,
+  "any_gold_decomposed": 1
+ },
+ "per_query": [
+  {
+   "id": "T01",
+   "type": "temporal",
+   "n_sub": 2,
+   "single": [
+    1.0,
+    1.0,
+    1
+   ],
+   "decomposed": [
+    0.5,
+    0.5,
+    1
+   ],
+   "found_by_decomp_only": []
+  },
+  {
+   "id": "M01",
+   "type": "multihop",
+   "n_sub": 2,
+   "single": [
+    1.0,
+    1.0,
+    1
+   ],
+   "decomposed": [
+    1.0,
+    1.0,
+    1
+   ],
+   "found_by_decomp_only": []
+  },
+  {
+   "id": "M04",
+   "type": "multihop",
+   "n_sub": 2,
+   "single": [
+    1.0,
+    1.0,
+    1
+   ],
+   "decomposed": [
+    1.0,
+    1.0,
+    1
+   ],
+   "found_by_decomp_only": []
+  },
+  {
+   "id": "M05",
+   "type": "multihop",
+   "n_sub": 2,
+   "single": [
+    1.0,
+    1.0,
+    1
+   ],
+   "decomposed": [
+    0.5,
+    0.5,
+    1
+   ],
+   "found_by_decomp_only": []
+  },
+  {
+   "id": "C01",
+   "type": "conflict",
+   "n_sub": 2,
+   "single": [
+    1.0,
+    1.0,
+    1
+   ],
+   "decomposed": [
+    1.0,
+    1.0,
+    1
+   ],
+   "found_by_decomp_only": []
+  },
+  {
+   "id": "C03",
+   "type": "conflict",
+   "n_sub": 2,
+   "single": [
+    1.0,
+    1.0,
+    1
+   ],
+   "decomposed": [
+    1.0,
+    1.0,
+    1
+   ],
+   "found_by_decomp_only": []
+  },
+  {
+   "id": "C04",
+   "type": "conflict",
+   "n_sub": 3,
+   "single": [
+    0.8,
+    0.75,
+    1
+   ],
+   "decomposed": [
+    1.0,
+    1.0,
+    1
+   ],
+   "found_by_decomp_only": [
+    "D08:1"
+   ]
+  }
+ ]
+}

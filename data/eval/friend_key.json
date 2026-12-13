@@ -1,0 +1,72 @@
+[
+ {
+  "n": 1,
+  "id": "E03",
+  "type": "exact"
+ },
+ {
+  "n": 2,
+  "id": "E10",
+  "type": "exact"
+ },
+ {
+  "n": 3,
+  "id": "E13",
+  "type": "exact"
+ },
+ {
+  "n": 4,
+  "id": "S07",
+  "type": "semantic"
+ },
+ {
+  "n": 5,
+  "id": "S01",
+  "type": "semantic"
+ },
+ {
+  "n": 6,
+  "id": "T05",
+  "type": "temporal"
+ },
+ {
+  "n": 7,
+  "id": "T02",
+  "type": "temporal"
+ },
+ {
+  "n": 8,
+  "id": "R04",
+  "type": "relationship"
+ },
+ {
+  "n": 9,
+  "id": "R06",
+  "type": "relationship"
+ },
+ {
+  "n": 10,
+  "id": "M08",
+  "type": "multihop"
+ },
+ {
+  "n": 11,
+  "id": "M06",
+  "type": "multihop"
+ },
+ {
+  "n": 12,
+  "id": "C07",
+  "type": "conflict"
+ },
+ {
+  "n": 13,
+  "id": "C04",
+  "type": "conflict"
+ },
+ {
+  "n": 14,
+  "id": "C02",
+  "type": "conflict"
+ }
+]

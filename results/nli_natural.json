@@ -1,0 +1,43 @@
+{
+ "baseline 1: heuristic": {
+  "accuracy": 0.164,
+  "macro_f1": 0.208,
+  "n": 61,
+  "false_conflict_rate": 0.623,
+  "acc_without_borderline": 0.179,
+  "confusion": {
+   "neutral->contradiction": 38,
+   "entailment->entailment": 7,
+   "entailment->neutral": 4,
+   "neutral->entailment": 9,
+   "neutral->neutral": 3
+  }
+ },
+ "baseline 2: zero-shot": {
+  "accuracy": 0.689,
+  "macro_f1": 0.411,
+  "n": 61,
+  "false_conflict_rate": 0.18,
+  "acc_without_borderline": 0.696,
+  "confusion": {
+   "neutral->neutral": 39,
+   "neutral->contradiction": 11,
+   "entailment->entailment": 3,
+   "entailment->neutral": 8
+  }
+ },
+ "fine-tuned (synthetic)": {
+  "accuracy": 0.656,
+  "macro_f1": 0.425,
+  "n": 61,
+  "false_conflict_rate": 0.213,
+  "acc_without_borderline": 0.661,
+  "confusion": {
+   "neutral->contradiction": 13,
+   "neutral->neutral": 36,
+   "entailment->entailment": 4,
+   "entailment->neutral": 7,
+   "neutral->entailment": 1
+  }
+ }
+}

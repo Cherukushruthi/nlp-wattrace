@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-13",
+ "annotator": "one friend (not the student)",
+ "n_questions": 14,
+ "full_agree": 11,
+ "partial_agree": 1,
+ "inconclusive": 2,
+ "partial": [
+  "C07"
+ ],
+ "inconclusive_ids": [
+  "R04",
+  "C04"
+ ],
+ "note": "Friend saw question + passages (no gold answer). R04 inconclusive: shown passage lacked the sentence; C04 inconclusive: only 2 of 5 evidence passages shown. R04 gold later confirmed against D03 p1. Single annotator, no kappa."
+}

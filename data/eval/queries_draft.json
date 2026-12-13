@@ -1,0 +1,980 @@
+{
+ "meta": {
+  "created": "2026-12-12",
+  "status": "DRAFT written by an AI assistant from sentences printed from the corpus. Every gold answer and evidence page must be checked against the source document by the student before use.",
+  "evidence_format": "DOC:PDF_PAGE (HTML and XML documents are page 1). Retrieval is scored at page level.",
+  "split_rule": "dev = tuning (router, k, chunk size); test = touched once for final numbers. Never train a model on these queries."
+ },
+ "queries": [
+  {
+   "id": "E01",
+   "type": "exact",
+   "split": "dev",
+   "query": "How much electricity did data centres use worldwide in 2024, in TWh?",
+   "gold_answer": "About 415 TWh, around 1.5% of global electricity consumption in 2024.",
+   "gold_evidence": [
+    "D02:1",
+    "D03:1",
+    "D18:49",
+    "D18:14"
+   ],
+   "answerable": true,
+   "notes": " | 2026-12-13: equivalent pages added by identical-sentence match: D18:14",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "E02",
+   "type": "exact",
+   "split": "dev",
+   "query": "What is the median energy per Gemini Apps text prompt reported by Google?",
+   "gold_answer": "0.24 Wh (watt-hours).",
+   "gold_evidence": [
+    "D13:1",
+    "D15:1",
+    "D16:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "E03",
+   "type": "exact",
+   "split": "test",
+   "query": "How much water does the median Gemini Apps text prompt consume?",
+   "gold_answer": "0.26 mL (about five drops).",
+   "gold_evidence": [
+    "D13:1",
+    "D15:8",
+    "D16:1",
+    "D15:1"
+   ],
+   "answerable": true,
+   "notes": " | 2026-12-13: equivalent pages added by identical-sentence match: D15:1",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "E04",
+   "type": "exact",
+   "split": "dev",
+   "query": "How much electricity did US data centres use in 2023 according to the LBNL report?",
+   "gold_answer": "About 176 TWh, roughly 4.4% of US electricity.",
+   "gold_evidence": [
+    "D06:52",
+    "D08:1",
+    "D10:1",
+    "D11:6",
+    "D11:2",
+    "D11:4",
+    "D11:8"
+   ],
+   "answerable": true,
+   "notes": "One passage of the LBNL report (p58) says about 178 TWh; see conflict query C05. | 2026-12-13: equivalent pages added by identical-sentence match: D11:2, D11:4, D11:8",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "E05",
+   "type": "exact",
+   "split": "dev",
+   "query": "What range of US data centre electricity use does LBNL project for 2028?",
+   "gold_answer": "Roughly 325 to 580 TWh.",
+   "gold_evidence": [
+    "D06:8",
+    "D08:1",
+    "D09:1",
+    "D12:12"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "E06",
+   "type": "exact",
+   "split": "test",
+   "query": "What share of total US electricity could data centres consume by 2028?",
+   "gold_answer": "About 6.7% to 12%.",
+   "gold_evidence": [
+    "D08:1",
+    "D09:1",
+    "D11:2",
+    "D11:4"
+   ],
+   "answerable": true,
+   "notes": " | 2026-12-13: equivalent pages added by identical-sentence match: D11:4",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "E07",
+   "type": "exact",
+   "split": "test",
+   "query": "What global data centre electricity demand does the IEA's 2025 report project for 2030?",
+   "gold_answer": "Around 945 TWh, more than double today's level.",
+   "gold_evidence": [
+    "D05:1",
+    "D03:1",
+    "D02:1",
+    "D18:65",
+    "D18:14"
+   ],
+   "answerable": true,
+   "notes": " | 2026-12-13: equivalent pages added by identical-sentence match: D18:65, D18:14",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "E08",
+   "type": "exact",
+   "split": "test",
+   "query": "What global data centre electricity consumption does the IEA's updated projection give for 2030?",
+   "gold_answer": "About 950 TWh, up from 485 TWh in 2025 (around 3% of global electricity demand).",
+   "gold_evidence": [
+    "D04:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "E09",
+   "type": "exact",
+   "split": "dev",
+   "query": "How much energy does the median Gemini prompt use if only active TPU and GPU power is counted?",
+   "gold_answer": "0.10 Wh.",
+   "gold_evidence": [
+    "D13:1",
+    "D15:6"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "E10",
+   "type": "exact",
+   "split": "test",
+   "query": "What is the average power usage effectiveness (PUE) of Google's data centre fleet?",
+   "gold_answer": "A fleetwide average PUE of 1.09.",
+   "gold_evidence": [
+    "D15:8"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "E11",
+   "type": "exact",
+   "split": "test",
+   "query": "How much energy did Sam Altman say an average ChatGPT prompt uses?",
+   "gold_answer": "Approximately 0.34 Wh per average query (Sam Altman blog post, as quoted in D17).",
+   "gold_evidence": [
+    "D15:2",
+    "D17:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "E12",
+   "type": "exact",
+   "split": "dev",
+   "query": "How much carbon does Google report for the median Gemini Apps text prompt?",
+   "gold_answer": "0.03 gCO2e.",
+   "gold_evidence": [
+    "D13:1",
+    "D15:8"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "E13",
+   "type": "exact",
+   "split": "test",
+   "query": "How much electricity do data centres in India use?",
+   "gold_answer": "Around 9 TWh, about 0.5% of India's total consumption.",
+   "gold_evidence": [
+    "D18:58"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "E14",
+   "type": "exact",
+   "split": "test",
+   "query": "Which region had the largest share of global data centre electricity consumption in 2024, and what was the share?",
+   "gold_answer": "The United States, with 45% (China 25%, Europe 15%).",
+   "gold_evidence": [
+    "D02:1",
+    "D18:14"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "E15",
+   "type": "exact",
+   "split": "test",
+   "query": "What share of global gallium refining does China account for?",
+   "gold_answer": "About 98-99%: D18 p205 says 98% of gallium refining; D18 p17 and the executive summary say around 99% of refined supply.",
+   "gold_evidence": [
+    "D18:205",
+    "D18:17",
+    "D02:1"
+   ],
+   "answerable": true,
+   "notes": " | CORRECTED 2026-12-13 AFTER the test run: corpus states both 98% (D18 p205) and 99% (D18 p17, D02). Original gold was '98%'. Test results were not rerun.",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "S01",
+   "type": "semantic",
+   "split": "dev",
+   "query": "What is the main source of electricity for data centres in the United States today?",
+   "gold_answer": "Natural gas, with a share of over 40%, followed by renewables (mostly solar PV and wind) at 24%.",
+   "gold_evidence": [
+    "D18:87"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "S02",
+   "type": "semantic",
+   "split": "dev",
+   "query": "How much of the planned data centre pipeline is at risk because of grid strain?",
+   "gold_answer": "Around 20% of planned data centre projects could be at risk of delays.",
+   "gold_evidence": [
+    "D02:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "S03",
+   "type": "semantic",
+   "split": "test",
+   "query": "Which parts of the world have many internet users but little data centre capacity?",
+   "gold_answer": "Emerging and developing economies other than China: 50% of the world's internet users but less than 10% of global data centre capacity.",
+   "gold_evidence": [
+    "D02:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "S04",
+   "type": "semantic",
+   "split": "test",
+   "query": "Could data centres help stabilise power grids with batteries?",
+   "gold_answer": "By 2030 around 20-25 GW of battery storage could be installed in data centres globally, potentially making them a grid asset if incentives are right.",
+   "gold_evidence": [
+    "D04:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "S05",
+   "type": "semantic",
+   "split": "test",
+   "query": "Are new US data centres being built in new locations or in existing clusters?",
+   "gold_answer": "About 50% of the capacity under development in the US is in markets with over 1 GW of installed capacity, i.e. in existing large clusters (D18).",
+   "gold_evidence": [
+    "D02:1",
+    "D18:98"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "S06",
+   "type": "semantic",
+   "split": "dev",
+   "query": "How much electricity would internet searches use if they all became AI text queries?",
+   "gold_answer": "Less than 4 TWh a year, under 1% of today's data centre consumption.",
+   "gold_evidence": [
+    "D04:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "S07",
+   "type": "semantic",
+   "split": "test",
+   "query": "How much latency does moving workloads between European data centres add?",
+   "gold_answer": "Video call latency increases by only 10% (Kelly et al., 2016).",
+   "gold_evidence": [
+    "D18:103"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "T01",
+   "type": "temporal",
+   "split": "dev",
+   "query": "How did US data centre electricity use change between 2014 and 2023?",
+   "gold_answer": "It climbed from 58 TWh in 2014 to 176 TWh in 2023 (DOE release).",
+   "gold_evidence": [
+    "D08:1",
+    "D09:1"
+   ],
+   "answerable": true,
+   "notes": "The LBNL report itself says about 60 TWh for 2014-2016 (D06 p7); see C04.",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "T02",
+   "type": "temporal",
+   "split": "test",
+   "query": "What did US data centres consume around 2018, and what share was that?",
+   "gold_answer": "About 76 TWh in 2018, 1.9% of US electricity.",
+   "gold_evidence": [
+    "D06:52"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "T03",
+   "type": "temporal",
+   "split": "dev",
+   "query": "How fast has global data centre electricity consumption grown since 2017?",
+   "gold_answer": "Around 12% per year, more than four times faster than total electricity consumption.",
+   "gold_evidence": [
+    "D02:1",
+    "D18:14"
+   ],
+   "answerable": true,
+   "notes": " | 2026-12-13: equivalent pages added by identical-sentence match: D18:14",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "T04",
+   "type": "temporal",
+   "split": "test",
+   "query": "How much did global data centre electricity demand grow in 2025?",
+   "gold_answer": "17% in 2025 (AI-focused data centres grew 50%).",
+   "gold_evidence": [
+    "D04:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "T05",
+   "type": "temporal",
+   "split": "dev",
+   "query": "How much did Google's energy per median Gemini prompt fall over one year?",
+   "gold_answer": "A 33x reduction in energy (and a 44x reduction in carbon footprint) over one year.",
+   "gold_evidence": [
+    "D16:1",
+    "D15:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "T06",
+   "type": "temporal",
+   "split": "test",
+   "query": "What data centre emissions does the IEA's 2025 report project for 2035 compared with today?",
+   "gold_answer": "From about 180 Mt today to 300 Mt in the Base Case by 2035, and up to 500 Mt in the Lift-Off Case.",
+   "gold_evidence": [
+    "D02:1",
+    "D18:18"
+   ],
+   "answerable": true,
+   "notes": " | 2026-12-13: equivalent pages added by identical-sentence match: D18:18",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "T07",
+   "type": "temporal",
+   "split": "test",
+   "query": "How much did the largest technology companies spend on capital expenditure in 2025, and what is expected for 2026?",
+   "gold_answer": "More than USD 400 billion in 2025, expected to jump by another 75% in 2026.",
+   "gold_evidence": [
+    "D04:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "T08",
+   "type": "temporal",
+   "split": "test",
+   "query": "How did the share of investment attributable to accelerated server capex change from 2015 to 2030?",
+   "gold_answer": "From 10% in 2015 to 45% in 2030.",
+   "gold_evidence": [
+    "D18:224"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "T09",
+   "type": "temporal",
+   "split": "test",
+   "query": "How fast does Southern Company expect its electricity sales to grow because of data centres?",
+   "gold_answer": "6% each year from 2025 to 2028, up from a prior predicted growth rate of 1-2%.",
+   "gold_evidence": [
+    "D06:13"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "R01",
+   "type": "relationship",
+   "split": "dev",
+   "query": "Who disclosed the 0.34 Wh per ChatGPT prompt figure, and where?",
+   "gold_answer": "Sam Altman (OpenAI CEO) in a June 2025 blog post.",
+   "gold_evidence": [
+    "D15:2",
+    "D17:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "R02",
+   "type": "relationship",
+   "split": "test",
+   "query": "Which paper reports 0.24 Wh for the median Gemini prompt?",
+   "gold_answer": "'Measuring the environmental impact of delivering AI at Google Scale' (arXiv 2508.15734).",
+   "gold_evidence": [
+    "D16:1",
+    "D15:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "R03",
+   "type": "relationship",
+   "split": "dev",
+   "query": "Which laboratory produced the study that estimated US data centre use at 176 TWh in 2023?",
+   "gold_answer": "Lawrence Berkeley National Laboratory (LBNL).",
+   "gold_evidence": [
+    "D11:6",
+    "D06:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "R04",
+   "type": "relationship",
+   "split": "test",
+   "query": "Which two countries account for nearly 80% of global data centre electricity growth to 2030?",
+   "gold_answer": "China and the United States.",
+   "gold_evidence": [
+    "D03:1",
+    "D18:64"
+   ],
+   "answerable": true,
+   "notes": " | 2026-12-13: equivalent pages added by identical-sentence match: D18:64",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "R05",
+   "type": "relationship",
+   "split": "test",
+   "query": "Whose life cycle assessment reports 1.14 gCO2e and 45 mL of water per 400-token response?",
+   "gold_answer": "Mistral AI, for its Large 2 model.",
+   "gold_evidence": [
+    "D17:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "R06",
+   "type": "relationship",
+   "split": "test",
+   "query": "What would Google's carbon footprint per median prompt be under a location-based approach, according to critics?",
+   "gold_answer": "0.09 gCO2e instead of 0.03 gCO2e.",
+   "gold_evidence": [
+    "D17:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "M01",
+   "type": "multihop",
+   "split": "dev",
+   "query": "How many times larger is Google's comprehensive per-prompt energy estimate than its active-chip-only estimate?",
+   "gold_answer": "0.24 Wh / 0.10 Wh = 2.4 times.",
+   "gold_evidence": [
+    "D13:1"
+   ],
+   "answerable": true,
+   "notes": "Needs two sentences (possibly two chunks).",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "M02",
+   "type": "multihop",
+   "split": "test",
+   "query": "Is the IEA's 2030 data centre projection higher or lower in the 2026 update than in the 2025 report, and by how much?",
+   "gold_answer": "Slightly higher: about 950 TWh (2026 update) versus about 945 TWh (2025 report), roughly 5 TWh.",
+   "gold_evidence": [
+    "D04:1",
+    "D05:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "M03",
+   "type": "multihop",
+   "split": "test",
+   "query": "How much higher is the Altman ChatGPT figure than Google's median Gemini figure, and can they be compared directly?",
+   "gold_answer": "0.34 Wh vs 0.24 Wh: 0.10 Wh (about 1.4 times) higher, but the commentary says they are not directly comparable.",
+   "gold_evidence": [
+    "D17:1",
+    "D15:2"
+   ],
+   "answerable": true,
+   "notes": "Check D17 for the exact reasons it gives.",
+   "verified": true,
+   "verified_by": "source-sentence check 2026-12-13 (assistant read the printed page sentences); student to confirm"
+  },
+  {
+   "id": "M04",
+   "type": "multihop",
+   "split": "dev",
+   "query": "By what factor did US data centre electricity use grow from 2014 to 2023 according to the DOE release?",
+   "gold_answer": "About 3 times (58 TWh to 176 TWh = 3.03x).",
+   "gold_evidence": [
+    "D08:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "M05",
+   "type": "multihop",
+   "split": "dev",
+   "query": "Is a compound annual growth of 13-27% consistent with US data centre use rising from 176 TWh in 2023 to 325-580 TWh in 2028?",
+   "gold_answer": "Yes: 176 to 325 TWh over five years is about 13% per year, and 176 to 580 TWh is about 27% per year.",
+   "gold_evidence": [
+    "D10:1",
+    "D08:1"
+   ],
+   "answerable": true,
+   "notes": "Arithmetic checked: (325/176)^(1/5)=1.13, (580/176)^(1/5)=1.27.",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "M06",
+   "type": "multihop",
+   "split": "test",
+   "query": "How does the share of electricity used by data centres in the US in 2023 compare with the global share in 2024?",
+   "gold_answer": "US about 4.4% (2023) vs global about 1.5% (2024): roughly three times, although years and geographic scope differ.",
+   "gold_evidence": [
+    "D08:1",
+    "D02:1",
+    "D18:14"
+   ],
+   "answerable": true,
+   "notes": " | 2026-12-13: equivalent pages added by identical-sentence match: D18:14",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "M07",
+   "type": "multihop",
+   "split": "test",
+   "query": "Is the IEA's 485 TWh for 2025 consistent with 415 TWh in 2024 and 17% growth?",
+   "gold_answer": "Yes: 415 x 1.17 is about 485 TWh.",
+   "gold_evidence": [
+    "D02:1",
+    "D04:1",
+    "D18:14"
+   ],
+   "answerable": true,
+   "notes": "Arithmetic: 415*1.17 = 485.6. | 2026-12-13: equivalent pages added by identical-sentence match: D18:14",
+   "verified": false,
+   "verified_by": ""
+  },
+  {
+   "id": "M08",
+   "type": "multihop",
+   "split": "test",
+   "query": "What part of Google's 0.24 Wh per prompt comes from the AI accelerator?",
+   "gold_answer": "0.14 Wh, about 58% of the total (host CPU and DRAM 0.06 Wh, 25%).",
+   "gold_evidence": [
+    "D15:7"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13"
+  },
+  {
+   "id": "C01",
+   "type": "conflict",
+   "split": "dev",
+   "query": "Do Google's 0.24 Wh and 0.10 Wh per Gemini prompt contradict each other?",
+   "gold_answer": "No. Both are median estimates but with different scope: 0.24 Wh uses the comprehensive methodology (whole serving stack), 0.10 Wh counts only active TPU and GPU consumption.",
+   "gold_evidence": [
+    "D13:1",
+    "D15:6"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": "",
+   "conflict_label": "scope_difference"
+  },
+  {
+   "id": "C02",
+   "type": "conflict",
+   "split": "test",
+   "query": "Do the roughly 0.3 Wh and 0.34 Wh estimates for a ChatGPT prompt conflict?",
+   "gold_answer": "Not clearly. Both are approximate: one describes a 'typical' prompt (about 0.3 Wh), the other is Altman's 'average' prompt (about 0.34 Wh). The difference is small and may reflect a different statistic or rounding; the texts do not call it a conflict.",
+   "gold_evidence": [
+    "D15:2"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": "",
+   "conflict_label": "statistic_or_rounding"
+  },
+  {
+   "id": "C03",
+   "type": "conflict",
+   "split": "dev",
+   "query": "Can Gemini's 0.24 Wh be compared directly with ChatGPT's 0.34 Wh?",
+   "gold_answer": "No. The commentary says the numbers are not directly comparable (median vs average, and different methodology).",
+   "gold_evidence": [
+    "D17:1",
+    "D15:2"
+   ],
+   "answerable": true,
+   "notes": "Check D17 for the exact reasons.",
+   "verified": true,
+   "verified_by": "source-sentence check 2026-12-13 (assistant read the printed page sentences); student to confirm",
+   "conflict_label": "not_comparable"
+  },
+  {
+   "id": "C04",
+   "type": "conflict",
+   "split": "dev",
+   "query": "What was US data centre electricity use in 2014: 58, 60 or 70 TWh?",
+   "gold_answer": "The documents disagree and do not reconcile it: 58 TWh (DOE release), about 60 TWh in 2014-2016 (LBNL report), approximately 70 TWh (DOE fact sheet).",
+   "gold_evidence": [
+    "D08:1",
+    "D09:1",
+    "D06:7",
+    "D06:52",
+    "D10:1"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13",
+   "conflict_label": "unresolved_conflict"
+  },
+  {
+   "id": "C05",
+   "type": "conflict",
+   "split": "test",
+   "query": "Is US data centre electricity use in 2023 176 TWh or 178 TWh?",
+   "gold_answer": "Mostly 176 TWh (LBNL p52, DOE release, fact sheet, CRS); one passage in the LBNL report (p58) says approximately 178 TWh. The text gives no explanation: an unresolved internal inconsistency.",
+   "gold_evidence": [
+    "D06:52",
+    "D06:58",
+    "D08:1",
+    "D10:1",
+    "D11:6",
+    "D11:2",
+    "D11:4",
+    "D11:8"
+   ],
+   "answerable": true,
+   "notes": " | 2026-12-13: equivalent pages added by identical-sentence match: D11:2, D11:4, D11:8",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13",
+   "conflict_label": "unresolved_internal"
+  },
+  {
+   "id": "C06",
+   "type": "conflict",
+   "split": "test",
+   "query": "Do the IEA's 2025 report and its 2026 update agree on data centre emissions in 2035?",
+   "gold_answer": "They differ by edition: the 2025 report gives about 300 Mt in the Base Case (up to 500 Mt in Lift-Off); the 2026 update gives about 350 Mt in 2035. An edition revision, not an error.",
+   "gold_evidence": [
+    "D02:1",
+    "D04:1",
+    "D18:18"
+   ],
+   "answerable": true,
+   "notes": "Check the scenario wording in D04. | D18:18 added 2026-12-13: same sentence as D02:1 (full report vs executive summary).",
+   "verified": true,
+   "verified_by": "source-sentence check 2026-12-13 (assistant read the printed page sentences); student to confirm",
+   "conflict_label": "edition_revision"
+  },
+  {
+   "id": "C07",
+   "type": "conflict",
+   "split": "test",
+   "query": "Do the IEA and the CRS agree on how much of a data centre's electricity goes to cooling?",
+   "gold_answer": "Not exactly: the IEA gives about 7% (efficient hyperscale) to over 30% (less-efficient enterprise); the CRS says cooling could account for another 38-40% (and about 50% together with power supply in a small data centre in an office). Different data centre types and sources.",
+   "gold_evidence": [
+    "D03:1",
+    "D11:7",
+    "D11:8",
+    "D18:53"
+   ],
+   "answerable": true,
+   "notes": " | 2026-12-13: equivalent pages added by identical-sentence match: D18:53",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13",
+   "conflict_label": "scope_or_source_difference"
+  },
+  {
+   "id": "C08",
+   "type": "conflict",
+   "split": "test",
+   "query": "Is the 4.4% in the IEA's 2035 projection the same quantity as the 4.4% US share in 2023?",
+   "gold_answer": "No. LBNL: about 4.4% of total US electricity in 2023. IEA: around 4.4% of global electricity demand in 2035 in a high-growth case. Different region, year and scenario.",
+   "gold_evidence": [
+    "D03:1",
+    "D08:1"
+   ],
+   "answerable": true,
+   "notes": "Check which scenario D03 means.",
+   "verified": true,
+   "verified_by": "source-sentence check 2026-12-13 (assistant read the printed page sentences); student to confirm",
+   "conflict_label": "same_number_different_scope"
+  },
+  {
+   "id": "C09",
+   "type": "conflict",
+   "split": "test",
+   "query": "Do the 50 GWh and 310 GWh estimates of AI training energy conflict?",
+   "gold_answer": "No. They describe different models and studies: 'another large AI model' in a May 2025 study (about 50 GWh, CRS) and the largest model in the IEA dataset (about 310 GWh, maximum power about 154 MW).",
+   "gold_evidence": [
+    "D11:7",
+    "D18:42"
+   ],
+   "answerable": true,
+   "notes": "",
+   "verified": false,
+   "verified_by": "",
+   "conflict_label": "different_entities"
+  },
+  {
+   "id": "C10",
+   "type": "conflict",
+   "split": "test",
+   "query": "Do the IEA's 12% annual growth since 2017 and its 17% growth in 2025 conflict?",
+   "gold_answer": "No. One is an average annual growth rate over the period since 2017, the other is growth in the single year 2025.",
+   "gold_evidence": [
+    "D02:1",
+    "D04:1",
+    "D18:14"
+   ],
+   "answerable": true,
+   "notes": " | 2026-12-13: equivalent pages added by identical-sentence match: D18:14",
+   "verified": true,
+   "verified_by": "student: read gold answer against the source sentences, 2026-12-13",
+   "conflict_label": "different_period"
+  },
+  {
+   "id": "U01",
+   "type": "unanswerable",
+   "split": "dev",
+   "query": "What is Microsoft Copilot's energy use per prompt?",
+   "gold_answer": "NOT IN CORPUS - the system should abstain.",
+   "gold_evidence": [],
+   "answerable": false,
+   "notes": "Keep only if the absence check finds no relevant hit.",
+   "verified": false,
+   "verified_by": "",
+   "absence_check_regex": [
+    "Copilot"
+   ]
+  },
+  {
+   "id": "U02",
+   "type": "unanswerable",
+   "split": "dev",
+   "query": "How much energy does a DeepSeek model use per query?",
+   "gold_answer": "NOT IN CORPUS - the system should abstain.",
+   "gold_evidence": [],
+   "answerable": false,
+   "notes": "Keep only if the absence check finds no relevant hit.",
+   "verified": false,
+   "verified_by": "",
+   "absence_check_regex": [
+    "DeepSeek"
+   ]
+  },
+  {
+   "id": "U03",
+   "type": "unanswerable",
+   "split": "test",
+   "query": "How many gigawatts of data centre capacity are installed in Brazil?",
+   "gold_answer": "NOT IN CORPUS - the system should abstain.",
+   "gold_evidence": [],
+   "answerable": false,
+   "notes": "Keep only if the absence check finds no relevant hit.",
+   "verified": false,
+   "verified_by": "",
+   "absence_check_regex": [
+    "Brazil"
+   ]
+  },
+  {
+   "id": "U04",
+   "type": "unanswerable",
+   "split": "test",
+   "query": "What does Anthropic report for the energy used per Claude query?",
+   "gold_answer": "NOT IN CORPUS - the system should abstain.",
+   "gold_evidence": [],
+   "answerable": false,
+   "notes": "Keep only if the absence check finds no relevant hit.",
+   "verified": false,
+   "verified_by": "",
+   "absence_check_regex": [
+    "Anthropic",
+    "Claude"
+   ]
+  },
+  {
+   "id": "U05",
+   "type": "unanswerable",
+   "split": "test",
+   "query": "What is the projected data centre electricity use in 2040 or 2050?",
+   "gold_answer": "NOT IN CORPUS - the system should abstain.",
+   "gold_evidence": [],
+   "answerable": false,
+   "notes": "Keep only if the absence check finds no relevant hit.",
+   "verified": false,
+   "verified_by": "",
+   "absence_check_regex": [
+    "(2040|2050).{0,100}TWh",
+    "TWh.{0,100}(2040|2050)"
+   ]
+  },
+  {
+   "id": "U06",
+   "type": "unanswerable",
+   "split": "test",
+   "query": "What do data centres in Germany pay for electricity per MWh?",
+   "gold_answer": "NOT IN CORPUS - the system should abstain.",
+   "gold_evidence": [],
+   "answerable": false,
+   "notes": "Keep only if the absence check finds no relevant hit.",
+   "verified": false,
+   "verified_by": "",
+   "absence_check_regex": [
+    "Germany"
+   ]
+  },
+  {
+   "id": "U07",
+   "type": "unanswerable",
+   "split": "test",
+   "query": "How much energy does a single Grok prompt use?",
+   "gold_answer": "Not answerable: the corpus has no per-prompt energy figure for Grok (xAI Colossus appears only in a list of supercomputers).",
+   "gold_evidence": [],
+   "answerable": false,
+   "notes": "replaced: image-generation energy IS in D01/D18, Mistral per-response figure IS in D14; absence checked 2026-12-12",
+   "verified": false,
+   "verified_by": "",
+   "absence_check_regex": [
+    "\\bGrok\\b"
+   ]
+  },
+  {
+   "id": "U08",
+   "type": "unanswerable",
+   "split": "test",
+   "query": "What did Meta report for the energy used to train Llama models?",
+   "gold_answer": "NOT IN CORPUS - the system should abstain.",
+   "gold_evidence": [],
+   "answerable": false,
+   "notes": "Keep only if the absence check finds no relevant hit.",
+   "verified": false,
+   "verified_by": "",
+   "absence_check_regex": [
+    "Llama"
+   ]
+  }
+ ]
+}

@@ -29,8 +29,9 @@ All reported latencies are single-threaded.
 ## Data (not redistributed)
 Raw documents are not included. `data/urls.csv` lists every source (title, publisher, URL, date accessed, licence/terms). To rebuild the corpus:
 ```
-python download_data.py            # downloads the 18 sources listed in data/urls.csv
+python download_data.py            # downloads 17 of the 18 sources listed in data/urls.csv
 ```
+Source D18 (the current IEA *Energy and AI* PDF) has no stable URL: open https://www.iea.org/reports/energy-and-ai, use the **Download PDF** button and save the file as `data/raw/pdf/D18.pdf`. The copy used here was last modified 2026-01-22 (SHA-256 starts with `3956b80152d4aac6`); IEA may replace the file, in which case page numbers in the gold evidence for D18 can shift.
 Then run, in this order (each script has a docstring with its options):
 ```
 python src/extract.py              # text per page -> data/processed

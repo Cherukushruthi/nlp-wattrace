@@ -40,7 +40,10 @@ with st.expander("Add a document (PDF, HTML or text) without rebuilding the syst
         try:
             with st.spinner("Extracting text, checking duplicates, extracting claims, updating indexes ..."):
                 info = add_uploaded(up.name, up.getvalue(), R)
-            st.success("Added as " + info["doc_id"]) if info["indexed"] else st.warning("Not indexed: " + info["duplicate"])
+            if info["indexed"]:
+                st.success("Added as " + info["doc_id"])
+            else:
+                st.warning("Not indexed: " + info["duplicate"])
             st.json(info)
             st.session_state.pop("result", None)
         except Exception as e:

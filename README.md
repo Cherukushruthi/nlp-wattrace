@@ -14,27 +14,7 @@ Question in, five-part answer out: supported facts, conflicts, explained differe
 
 ## Architecture
 
-```mermaid
-flowchart TD
-    subgraph OFF["Offline: processing (once)"]
-        A["18 public documents<br/>PDF / HTML / XML"] --> B["Extract text<br/>PyMuPDF, BeautifulSoup"]
-        B --> C["Near-duplicate check<br/>MinHash"]
-        C --> D["Claim extraction<br/>regex + spaCy"]
-        C --> E["Chunks: 200 words, 40 overlap"]
-        D --> F[("SQLite<br/>docs, claims, chunks, relations")]
-        E --> F
-    end
-    subgraph ON["Online: 7 stages per question"]
-        Q["1. Ask: user question"] --> R["2. Route<br/>rule-based router"]
-        R --> S["3. Retrieve<br/>BM25 + dense MiniLM + FAISS, RRF, cross-encoder rerank"]
-        S --> X["4. Extract facts<br/>number, unit, year, source"]
-        X --> G["5. Compare<br/>comparability gate + source independence"]
-        G --> V["6. Verify<br/>threshold 4.5, retry once"]
-        V --> O["7. Answer: five parts with sources"]
-    end
-    F --> S
-    O --> UI["Streamlit app<br/>Answer, How it was found, Check a claim, Evaluation"]
-```
+![WattTrace architecture](docs/architecture.png)
 
 ## Setup
 ```
